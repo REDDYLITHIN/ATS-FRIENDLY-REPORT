@@ -1,0 +1,6 @@
+{
+  "name": "HireSmart AI",
+  "description": "AI-powered ATS resume analyzer, explainable job matching, tailored cover letters, and application tracker.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
